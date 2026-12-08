@@ -17,6 +17,7 @@ All providers run the same OpenClaw stack, so model support is consistent and al
 | [ClawCloud.net](https://clawcloud.net/) | $49/mo | $15 included | Fastest deployment (1 minute), includes API credits |
 | [ClawHosters](https://clawhosters.com/) | €19/mo (~$21) | Gemini Flash & DeepSeek included | EU-based (Germany), multi-platform, SSH access, ZeroTier VPN, personality wizard, skill system |
 | [GetClawCloud](https://GetClawCloud.com/) | 7-Day Free Trial | 2,000,000 Daily Tokens (Trial) | Risk-Free Power: 2M free daily tokens during trial, then BYOK. NVMe persistence, SSH, dedicated EU nodes. |
+| [HostYourBot](https://hostyourbot.com/agents/openclaw/) | $15.99/mo (OpenClaw needs Plus; plans from $8.99; as of 8 Dec 2026) | None, BYOK | A private Linux server per agent with its own IPv4 address and root access, OpenClaw installed before you sign in, nightly backups kept off the server |
 
 ### ⚠️ Raw VPS Providers (No Bundled AI)
 
@@ -158,6 +159,29 @@ This list covers 9 OpenClaw hosting and VPS services (including 2 raw VPS option
 - High-Performance Infrastructure: Hosted on dedicated EU nodes (Germany) with enterprise-grade NVMe persistent storage
 - Zero-Config Deployment: 1-click setup gets your OpenClaw instance online in minutes
 - Always-On Production Runtime: Self-healing infrastructure with persistent execution
+
+### 8. HostYourBot
+**Website**: [https://hostyourbot.com/agents/openclaw/](https://hostyourbot.com/agents/openclaw/)
+
+**Pricing** (as of 8 Dec 2026, US dollars, [source](https://hostyourbot.com/pricing/)):
+| Plan | Price | Hardware | AI Credits | Notes |
+|------|-------|----------|-----------|-------|
+| Starter | $8.99/mo | 1 vCPU, 2GB RAM, 20GB NVMe | None, BYOK | For lighter agents; too small for OpenClaw |
+| Plus | $15.99/mo | 2 vCPU, 4GB RAM, 30GB NVMe | None, BYOK | Smallest plan for OpenClaw |
+| Pro | $27.99/mo | 4 vCPU, 8GB RAM, 50GB NVMe | None, BYOK | For a team, or an agent that is kept busy |
+
+Billed monthly or yearly (two months free on a year), cancel any month, 7-day refund on a first order. 5% VAT is added for customers in the UAE and the other GCC countries only.
+
+**Key Features** (provider's own claims):
+- A private Linux server for each agent, with an IPv4 address of its own and root access
+- OpenClaw is installed on your server before you sign in; you paste your model API key and connect a chat app on a setup page, with no terminal needed
+- Bring your own key from OpenAI, Anthropic, Google, OpenRouter or another OpenAI-compatible provider; plans carry no bundled credits
+- Telegram, Discord, a Slack workspace and WhatsApp (WhatsApp connects through an unofficial bridge)
+- A monitor restarts the agent if it stops; agent updates in one click
+- Nightly backups of the whole server, kept off the server for 7 days
+- Support by ticket, answered by people
+- The same plans also run Hermes Agent, nanobot and other open-source agents, or your own Python or Node.js bot
+- Operated by Digital Gratified FZ-LLC (Ras Al Khaimah, United Arab Emirates); not affiliated with the OpenClaw project
 
 ## Key Insights
 
