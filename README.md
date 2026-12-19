@@ -17,6 +17,7 @@ All providers run the same OpenClaw stack, so model support is consistent and al
 | [ClawCloud.net](https://clawcloud.net/) | $49/mo | $15 included | Fastest deployment (1 minute), includes API credits |
 | [ClawHosters](https://clawhosters.com/) | €19/mo (~$21) | Gemini Flash & DeepSeek included | EU-based (Germany), multi-platform, SSH access, ZeroTier VPN, personality wizard, skill system |
 | [GetClawCloud](https://GetClawCloud.com/) | 7-Day Free Trial | 2,000,000 Daily Tokens (Trial) | Risk-Free Power: 2M free daily tokens during trial, then BYOK. NVMe persistence, SSH, dedicated EU nodes. |
+| [PC Place](https://pc.place/guides/openclaw-hosting) | $4/mo (2 GB RAM; 4 GB $8/mo; as of 19 Dec 2026) | None, BYOK | Full Linux VM with root and a desktop with Chrome you can watch, Install OpenClaw button (~2 min), billed per minute, pause keeps memory |
 
 ### ⚠️ Raw VPS Providers (No Bundled AI)
 
@@ -158,6 +159,24 @@ This list covers 9 OpenClaw hosting and VPS services (including 2 raw VPS option
 - High-Performance Infrastructure: Hosted on dedicated EU nodes (Germany) with enterprise-grade NVMe persistent storage
 - Zero-Config Deployment: 1-click setup gets your OpenClaw instance online in minutes
 - Always-On Production Runtime: Self-healing infrastructure with persistent execution
+
+### 8. PC Place
+**Website**: [https://pc.place/guides/openclaw-hosting](https://pc.place/guides/openclaw-hosting)
+
+**Pricing** (as of 19 Dec 2026, US dollars, billed by the minute and capped at the monthly price, [source](https://pc.place/llms.txt)):
+| Plan | Price | Hardware | AI Credits |
+|------|-------|----------|-----------|
+| 2 GB | $4/mo | 1 vCPU, 2GB RAM, 20GB NVMe | None, BYOK |
+| 4 GB (recommended for OpenClaw) | $8/mo | 2 vCPU, 4GB RAM, 30GB NVMe | None, BYOK |
+| 8 GB | $15/mo | 2 vCPU, 8GB RAM, 50GB NVMe | None, BYOK |
+
+**Key Features:**
+- Full KVM virtual machine (own kernel) with root, SSH and any port
+- Install OpenClaw button, or one API call (`POST /v1/pcs/{name}/apps/openclaw`); about 2 minutes on a 2 GB PC
+- BYOK: Anthropic, OpenAI or OpenRouter key; chat over WhatsApp or Telegram
+- A desktop with Chrome in the browser: watch OpenClaw's browser and take over for logins or CAPTCHAs
+- Pause keeps memory and running programs; a paused PC pays only for disk ($0.90/mo at 4 GB)
+- API, CLI and MCP server; US data center (Virginia)
 
 ## Key Insights
 
